@@ -1,0 +1,74 @@
+:root {
+    --background-color-white: #ffffff;
+    --text-color-black: #000000;
+    --text-color-gray: #b3b3b3;
+    --text-color-purple: #683093;
+    --online-color: #27c840;
+    --away-color: #febc2f;
+    --offline-color: #ff5f57;
+    --border-color-gray: #b3b3b3;
+}
+
+body {
+    height: 96vh;
+    width: 100vw;
+    display: flex;
+    align-items: flex-start;
+}
+
+aside {
+    left: 0vw;
+    height: 97vh;
+    width: 35vw;
+    background-color: var(--background-color-white);
+}
+
+.login-image-background {
+    height: 97vh;
+    width: 100vw;
+}
+
+.logo-site-company {
+    display: flex;
+    justify-content: center;
+}
+
+.login-content {
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 20vw;
+    height: 40vh;
+    border: 2px, solid, var(--border-color-gray);
+    border-radius: 25px;
+}
+
+form {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+input[type="text"] {
+    border: 1px solid var(--border-color-gray);
+    border-radius: 5px;
+    width: 330px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    padding: 5px;
+}
+
+.register {
+    width: 340px;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    padding: 5px;
+}
+
+.terms-and-conditions {
+    margin-top: 115px;
+    color: var(--text-color-purple);
+    font-family: "Roboto";
+}
